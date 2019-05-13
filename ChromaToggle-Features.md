@@ -16,7 +16,7 @@ The new blocks can even be mapped!  [Mapping guide coming soon**™**]
 ChromaToggle comes with several built in gamemodes of varying style, difficulty, intensity, and glory.
 These gamemodes have built in On-The-Fly map modifications to make them playable on *most* existing normal maps!
 
-* [List of ChromaToggle Gamemodes and their Descriptions](https://github.com/BinaryElement/Chroma/wiki/ChromaToggle---Gamemodes---Built-In)
+* [List of ChromaToggle Gamemodes and their Descriptions](https://github.com/BinaryElement/Chroma/wiki/ChromaToggle-Official-Gamemodes)
 
 ### Custom Gamemodes
 
