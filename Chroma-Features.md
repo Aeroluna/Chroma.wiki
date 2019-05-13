@@ -1,6 +1,6 @@
 Chroma, the core mod, is a one-stop-shop for all your lightwave desires, both long and short!  Chroma can replace *all* of your colour related plugins, for the low low fee of ~~everlasting servitude~~ free!!
 
-## RGB Lightmaps
+# RGB Lightmaps
 
 Chroma's big claim to fame - maps can be made with various fancy events, to include full control over colour.
 
@@ -10,7 +10,7 @@ This provides features such as fade ins, custom fade outs, soft strobing, gradie
 * Other features such as ring spin intensity and laser movement controls coming SOON™
 * Brand new Unity based map maker - ChroMapper - coming SOON™TM™
 
-### Technicolour
+# Technicolour
 
 Rainbow?  To hell with rainbows!  Technicolour is where it's at!  Sounds fancier!  *Because it is.*
 
@@ -38,7 +38,7 @@ Stop insulting lightmappers with your forceful takeover of their chosen colours 
     * Particles
       * Requires ChromaSparks™ Extension Plugin
 
-### Custom Colours
+# Custom Colours
 
 Why use a plugin called *Custom Colors* for custom colours??  They don't even have a U in their colour!  Blasphemy!  Even the way we spell colour has more content!
 
