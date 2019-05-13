@@ -2,6 +2,13 @@
 
 ChromaToggle is the behemoth of the gamemodes world.  Boasting new blocks, new sabers, new rules, new gamemodes, and new mechanics, ChromaToggle takes you down a path of difficulty you didn't even know could exist.
 
+### New Blocks
+
+Unleash your sadistic side in map making with **five new colours** and **two new block types**!
+New blocks can even be stacked with new colours!
+
+* [More Info On Blocks Here](https://github.com/BinaryElement/Chroma/wiki/ChromaToggle-Blocks)
+
 ### Built In Gamemodes
 
 ChromaToggle comes with several built in gamemodes of varying style, difficulty, intensity, and glory.
@@ -22,9 +29,3 @@ Create your own gamemodes using XML files!  Copy and tweak existing modes to tai
 * [Unicorn](https://www.youtube.com/watch?v=mD8zAizINHo) (Broken in 0.13 - Head Sabers Don't Work)
 * [Libertycorn](https://www.youtube.com/watch?v=WC5qcvkw1HI) (Broken in 0.13 - Head Sabers Don't Work)
 * [Tire Iron Saber](https://youtu.be/LkgFIaDcRwA)
-
-### New Blocks
-
-Unleash your sadistic side in map making with **five new colours** and **two new block types**!
-
-* [More Info On Blocks Here](https://github.com/BinaryElement/Chroma/wiki/ChromaToggle-Blocks)
