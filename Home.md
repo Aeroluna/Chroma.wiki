@@ -1,1 +1,1 @@
-![Chroma](https://i.imgur.com/V86jTNM.gifv)
+![Chroma](https://i.imgur.com/V86jTNM.gif)
