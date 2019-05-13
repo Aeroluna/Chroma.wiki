@@ -4,10 +4,12 @@ ChromaToggle is the behemoth of the gamemodes world.  Boasting new blocks, new s
 
 ### New Blocks
 
-Unleash your sadistic side in map making with **five new colours** and **two new block types**!
+Challenge yourself with **five new colours** and **two new block types**!
 New blocks can even be stacked with new colours!
 
 * [More Info On Blocks Here](https://github.com/BinaryElement/Chroma/wiki/ChromaToggle-Blocks)
+
+The new blocks can even be mapped!  [Mapping guide coming soon**™**]
 
 ### Built In Gamemodes
 
