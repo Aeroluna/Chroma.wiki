@@ -1,5 +1,3 @@
-# Chroma Features
-
 Chroma, the core mod, is a one-stop-shop for all your lightwave desires, both long and short!  Chroma can replace *all* of your colour related plugins, for the low low fee of ~~everlasting servitude~~ free!!
 
 ### RGB Lightmaps
