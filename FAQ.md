@@ -1,9 +1,9 @@
-### What Does This Mod Do?
+## What Does This Mod Do?
 
 Hoo boy I get this one a lot, and I can never answer it, because it's too damn big.
 Which is why this wiki exists now!  Start at the [Home Page](https://github.com/BinaryElement/Chroma/wiki) and maybe in a few hours you'll have the answer to that question!
 
-### When Will Chroma Release Publicly?  Or At Least Come Out Of CBT?
+## When Will Chroma Release Publicly?  Or At Least Come Out Of CBT?
 
 There's a few barriers to public release.
 
@@ -12,25 +12,25 @@ Second, at the same time 0.13.2 came out and destroyed all the mods, *especially
 
 Huge thanks to PlasmaPower for contributing the initial update to 0.13.2!
 
-### How Do I Select A Gamemode / How Do I Use Technicolour
+## How Do I Select A Gamemode / How Do I Use Technicolour
 
 When selecting your song (ie in the song list), look at the panel on your left - the panel where you turn on modifiers.
 Click the player settings button on that panel, and scroll down.  Chroma and ChromaToggle's options are there.
 
-### Why Aren't Gamemodes Under Modifiers?
+## Why Aren't Gamemodes Under Modifiers?
 
 Because they're not modifiers.  They change the entire gamemode.  Single Saber isn't a modifier.  Neither is Forced Single Saber.  Hecc.
 
-### How Do I Use Custom Gamemodes
+## How Do I Use Custom Gamemodes
 
 In your `UserData/Chroma` folder there is a folder called CustomGamemodes.
 XML files that denote the rules of custom gamemodes should be placed in that folder.  They will then appear at the end of the gamemode list in-game, prefixed with an asterisk*.
 
 You can get example custom gamemodes from in your `UserData/Chroma/ExampleGamemodes` folder.  You can also get them from the #sharing-is-caring channel in the [Chroma Discord](https://discord.gg/BBntx2e).
 
-### It Doesn't Work! / X Doesn't Work!
+## It Doesn't Work! / X Doesn't Work!
 
-See the troubleshooting page for, well, troubleshooting.
+See the [troubleshooting page](https://github.com/BinaryElement/Chroma/wiki/Troubleshooting) for, well, troubleshooting.
 
 ## I Installed ChromaToggle And I Can't Cut Any Blocks!  WHAT DO?!
 
