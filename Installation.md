@@ -28,7 +28,9 @@ For a proper ChromaToggle installation, you need to also install Chroma.  See th
   * Install *everything* from the zip file
     * ChromaToggle is less "foolproof" than Chroma, and messing up this step **will** cause errors
 
-### Custom Gamemodes
+### Installing Custom Gamemodes For ChromaToggle
+
+If you just installed ChromaToggle, stop - before you do any more, test it!  Make sure the built in gamemodes work before you try adding custom ones!
 
 Custom Gamemodes are in the form of .xml files.  You can get modes other players have made from the Chroma Discord, you can grab example gamemodes provided by ChromaToggle (including copies of the official gamemodes), or you can edit and create your own!
 
