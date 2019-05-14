@@ -9,7 +9,7 @@ Before you install **anything**, make sure you check the [dependencies section i
   * Including Chroma and ChromaToggle
 * [ChromaToggle](https://github.com/BinaryElement/Chroma/wiki/Installation#chromatoggle)
   * [Custom Gamemodes For ChromaToggle](https://github.com/BinaryElement/Chroma/wiki/Installation#installing-custom-gamemodes-for-chromatoggle)
-* [Other Extensions Plugins](https://github.com/BinaryElement/Chroma/wiki/Installation#other-extensions-plugins)
+* [Other Extensions Plugins](https://github.com/BinaryElement/Chroma/wiki/Installation#other-extension-plugins-eg-chromasparks)
 * [Changing Preferences Profile](https://github.com/BinaryElement/Chroma/wiki/Installation#changing-preferences-profile)
 
 # All Chroma Suite Plugins
