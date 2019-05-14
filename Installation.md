@@ -4,6 +4,14 @@ Despite Chroma's size, installation is fairly simple.  With that said, however, 
 
 Before you install **anything**, make sure you check the [dependencies section in the FAQ](https://github.com/BinaryElement/Chroma/wiki/Troubleshooting#make-sure-you-have-the-required-dependencies) and make sure you have all the dependencies you need!
 
+### Table Of Contents
+* [All Chroma Suite Plugins](https://github.com/BinaryElement/Chroma/wiki/Installation#all-chroma-suite-plugins)
+  * Including Chroma and ChromaToggle
+* [ChromaToggle](https://github.com/BinaryElement/Chroma/wiki/Installation#chromatoggle)
+  * [Custom Gamemodes For ChromaToggle](https://github.com/BinaryElement/Chroma/wiki/Installation#installing-custom-gamemodes-for-chromatoggle)
+* [Other Extensions Plugins](https://github.com/BinaryElement/Chroma/wiki/Installation#other-extensions-plugins)
+* [Changing Preferences Profile](https://github.com/BinaryElement/Chroma/wiki/Installation#changing-preferences-profile)
+
 # All Chroma Suite Plugins
 
 Typically, you should receive these plugins in a zip file.  If you've just been provided the DLL, and this is your first installation, stop immediately, and find the latest relevant zip release and install it properly.
@@ -43,6 +51,12 @@ Done!
   * You can find the example modes in `Userdata/Chroma/ExampleGamemodes`
   * You can find copies of the official gamemodes in `Userdata/Chroma/OfficialGamemodes`
     * (Editing these will *not* change the official gamemodes, they are for reference to use for making new custom modes)
+
+
+# Other Extension Plugins (EG. ChromaSparks)
+
+These plugins are basically small, normal plugins, which you should install like any normal plugin, with only *one* exception: you must have Chroma installed to use them.
+* ChromaSparks
 
 
 # Changing Preferences Profile
