@@ -43,7 +43,7 @@ Done!
     * (Editing these will *not* change the official gamemodes, they are for reference to use for making new custom modes)
 
 
-### Changing Preferences
+## Changing Preferences
 
 Chroma uses its own .ini file instead of the ModPrefs for saving all the settings you choose.  One cool thing about this is you can save multiple preferences and swap between them!
 
