@@ -4,7 +4,7 @@ Despite Chroma's size, installation is fairly simple.  With that said, however, 
 
 Before you install **anything**, make sure you check the [dependencies section in the FAQ](https://github.com/BinaryElement/Chroma/wiki/Troubleshooting#make-sure-you-have-the-required-dependencies) and make sure you have all the dependencies you need!
 
-## All Chroma Suite Plugins
+# All Chroma Suite Plugins
 
 Typically, you should receive these plugins in a zip file.  If you've just been provided the DLL, and this is your first installation, stop immediately, and find the latest relevant zip release and install it properly.
 
@@ -17,7 +17,7 @@ Done!  That's it!
   * Install *everything* from the zip file
   * DEPENDENCIES!  Make sure you have them!
 
-## ChromaToggle
+# ChromaToggle
 
 For a proper ChromaToggle installation, you need to also install Chroma.  See the above guidelines (All Chroma Suite Plugins) and follow that advice for both Chroma *and* ChromaToggle.
 
