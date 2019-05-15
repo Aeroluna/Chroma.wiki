@@ -3,6 +3,12 @@
 Hoo boy I get this one a lot, and I can never answer it, because it's too damn big.
 Which is why this wiki exists now!  Start at the [Home Page](https://github.com/BinaryElement/Chroma/wiki) and maybe in a few hours you'll have the answer to that question!
 
+## How Do I Play <Gamemode>
+
+To select a gamemode to use on any standard song, you can check the [How To Use](https://github.com/BinaryElement/Chroma/wiki/How-To-Use) page.
+
+To install custom gamemodes, see the [How Do I Use Custom Gamemodes section below](https://github.com/BinaryElement/Chroma/wiki/FAQ#how-do-i-use-custom-gamemodes)
+
 ## When Will Chroma Release Publicly?  Or At Least Come Out Of CBT?
 
 There's a few barriers to public release.
