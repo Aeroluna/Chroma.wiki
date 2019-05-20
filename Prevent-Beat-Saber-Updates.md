@@ -36,7 +36,7 @@ Making a backup of your Beat Saber installation is the global surefire way to ke
 This is as simple as copying the *entire* Beat Saber installation folder.  It is recommended to add the version number to the folder name.  You're done!
 
 For example, here is what SkyKiwi's steamapps/common folder looked like at the time of this guide!
-![SkyKiwi's Beat Saber Backups](https://i.imgur.com/VWKDl96.png)
+![SkyKiwi's Beat Saber Backups](https://i.imgur.com/SyJSj0V.png)
 
 If you wish to go back to one of these installations, simply copy your backup back to its original location, and rename the folder back the way it was.
 
