@@ -7,7 +7,7 @@ You can use either or both of these methods (doing both is highly recommended).
 
 # Preventing Updates
 
-### Steam
+## Steam
 
 First and foremost, you need to tell Steam not to update Beat Saber automatically.  To do this, simply go to your Steam Library, rightclick Beat Saber in your games list, and click properties.  Then navigate to the Updates tab and set it to "Only Update This Game When I Launch It".
 
@@ -23,7 +23,7 @@ The downsides of this are you cannot use the Steam Friends system while in offli
 
 Technically you only need to set Steam to offline mode to prevent updates, but setting Beat Saber to not update automatically will prevent a lot of accidental update cases.
 
-### Oculus
+## Oculus
 
 I don't use Oculus and don't know how it's done!  If there's a way, please message SkyKiwi on Discord to tell him how to do it!
 
