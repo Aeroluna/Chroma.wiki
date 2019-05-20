@@ -25,7 +25,9 @@ Technically you only need to set Steam to offline mode to prevent updates, but s
 
 ## Oculus
 
-I don't use Oculus and don't know how it's done!  If there's a way, please message SkyKiwi on Discord to tell him how to do it!
+I don't use Oculus and don't know how it's done!  If there's a way similar to Steam, please message SkyKiwi on Discord to tell him how to do it!
+
+However, the **General** method below will work for Oculus, as long as you prevent an update check before launching the game (by disconnecting from the internet, for example).
 
 # Saving/Restoring Backups
 
