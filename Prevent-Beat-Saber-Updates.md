@@ -25,9 +25,9 @@ Technically you only need to set Steam to offline mode to prevent updates, but s
 
 ## Oculus
 
-I don't use Oculus and don't know how it's done!  If there's a way similar to Steam, please message SkyKiwi on Discord to tell him how to do it!
+I don't use Oculus, so I can't be sure what the best method for this is, and have never tried any of them personally.  If you know of ways to block autoupdating on Oculus, message SkyKiwi on the Chroma Discord!
 
-However, the **General** method below will work for Oculus, as long as you prevent an update check before launching the game (by disconnecting from the internet, for example).
+However, the **General** category backup method below will absolutely work for *any* platform, including Oculus, as long as you prevent an update check before launching the game (by disconnecting from the internet, for example).
 
 ### Oculus Firewall (Windows 10) Method
 
