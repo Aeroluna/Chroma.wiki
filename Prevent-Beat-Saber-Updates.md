@@ -29,6 +29,15 @@ I don't use Oculus and don't know how it's done!  If there's a way similar to St
 
 However, the **General** method below will work for Oculus, as long as you prevent an update check before launching the game (by disconnecting from the internet, for example).
 
+### Oculus Firewall (Windows 10) Method
+
+Thanks to Spooky Ghost from the Chroma Discord, here are the instructions to prevent the Oculus Home app from autoupdating via Windows 10 Firewall
+
+* Enter the advanced settings for the windows firewall.
+* Add a new outgoing rule for a program.
+* Enter the path for the oculus client, usually in programFile/oculus/support/oculus-client/Oculusclient.exe
+* Block the connection for everything.
+
 # Saving/Restoring Backups
 
 ### General
