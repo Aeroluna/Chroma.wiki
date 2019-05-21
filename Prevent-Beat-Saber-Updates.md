@@ -52,3 +52,6 @@ For example, here is what SkyKiwi's steamapps/common folder looked like at the t
 If you wish to go back to one of these installations, simply copy your backup back to its original location, and rename the folder back the way it was.
 
 *However*, if you are connected to the internet, and your update settings aren't set to prevent this, the game will then instantly update again.  If you're on Steam, you can follow the instructions above to prevent updates.  If you're on Oculus, you may need to disconnect from the internet to play your old versions.
+
+**Notes:**
+* You don't need to backup your CustomSongs folder!  Just move it around when you restore versions.  Not copying this folder will drastically cut down the time and space consumed from backing up!
