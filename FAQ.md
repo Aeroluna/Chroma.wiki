@@ -1,3 +1,20 @@
+## Dependencies
+
+**Chroma Dependencies**
+* BSIPA v3.12.20 or higher
+* BS Utils 1.3.3 or higher
+* CustomUI 1.5.8 or higher
+* Harmony 1.2.1 or higher
+
+**ChromaToggle Dependencies**
+* Not currently up to date
+
+**ChromaSparks Dependencies*
+* Any working version of Chroma
+
+**SpinSaber Dependencies**
+* BSIPA 3.12.20 or higher
+
 ## What Does This Mod Do?
 
 Hoo boy I get this one a lot, and I can never answer it, because it's too damn big.
