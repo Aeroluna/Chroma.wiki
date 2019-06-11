@@ -9,7 +9,7 @@
 **ChromaToggle Dependencies**
 * Not currently up to date
 
-**ChromaSparks Dependencies*
+**ChromaSparks Dependencies**
 * Any working version of Chroma
 
 **SpinSaber Dependencies**
