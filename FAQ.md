@@ -1,3 +1,8 @@
+## What Does This Mod Do?
+
+Hoo boy I get this one a lot, and I can never answer it, because it's too damn big.
+Which is why this wiki exists now!  Start at the [Home Page](https://github.com/BinaryElement/Chroma/wiki) and maybe in a few hours you'll have the answer to that question!
+
 ## Dependencies
 
 **Chroma Dependencies**
@@ -14,11 +19,6 @@
 
 **SpinSaber Dependencies**
 * BSIPA 3.12.20 or higher
-
-## What Does This Mod Do?
-
-Hoo boy I get this one a lot, and I can never answer it, because it's too damn big.
-Which is why this wiki exists now!  Start at the [Home Page](https://github.com/BinaryElement/Chroma/wiki) and maybe in a few hours you'll have the answer to that question!
 
 ## How Do I Play Insert-Gamemode-Here
 
