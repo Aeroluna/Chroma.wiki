@@ -20,4 +20,4 @@ The Chroma Suite™ also boasts the most power in colour customization you've ev
 
 Currently, to download Chroma you need to join the [Chroma Discord](https://discord.gg/BBntx2e).
 There is a publicly available version for Beat Saber 0.12.2.
-To use the Chroma Suite on 0.13.2, you currently need to be part of the [Closed Beta Program](https://github.com/BinaryElement/Chroma/wiki/Closed-Beta).
+To use the Chroma Suite on The latest version of Beat Saber, you currently need to be part of the [Alpha Testing Program](https://github.com/BinaryElement/Chroma/wiki/Closed-Beta).
