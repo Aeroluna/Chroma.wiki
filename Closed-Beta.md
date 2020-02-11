@@ -1,5 +1,3 @@
-**Closed Beta was renamed to Alpha Testing to remove the confusion over closed vs open testing.  Everything here is still applicable, just no longer named correctly.  This page will be fixed when I get home.**
-
 The Chroma Suite uses a Closed Beta system for bug testing, new features, and various improvements before releasing public versions.  You *must* be a part of the [Chroma Discord](https://discord.gg/BBntx2e) to participate, as that's where all closed beta info and releases occur.
 
 Don't be afraid of Closed Beta just because of the name, it's a very non-stress system.  While closed beta applications are open, you need only read and agree to the Closed Beta criteria, which are outlined below.
