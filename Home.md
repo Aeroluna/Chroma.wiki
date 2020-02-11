@@ -12,7 +12,6 @@ The Chroma Suite™ also boasts the most power in colour customization you've ev
 ## Important Pages/Links
 * [**Chroma Discord**](https://discord.gg/BBntx2e)
 * [Chroma Features](https://github.com/Aeroluna/Chroma/wiki/Chroma-Features)
-* [ChromaToggle Features](https://github.com/Aeroluna/Chroma/wiki/ChromaToggle-Features)
 * [FAQ](https://github.com/Aeroluna/Chroma/wiki/FAQ)
 * [Troubleshooting](https://github.com/Aeroluna/Chroma/wiki/Troubleshooting)
 
