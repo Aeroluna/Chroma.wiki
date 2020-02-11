@@ -11,13 +11,13 @@ The Chroma Suite™ also boasts the most power in colour customization you've ev
 
 ## Important Pages/Links
 * [**Chroma Discord**](https://discord.gg/BBntx2e)
-* [Chroma Features](https://github.com/BinaryElement/Chroma/wiki/Chroma-Features)
-* [ChromaToggle Features](https://github.com/BinaryElement/Chroma/wiki/ChromaToggle-Features)
-* [FAQ](https://github.com/BinaryElement/Chroma/wiki/FAQ)
-* [Troubleshooting](https://github.com/BinaryElement/Chroma/wiki/Troubleshooting)
+* [Chroma Features](https://github.com/Aeroluna/Chroma/wiki/Chroma-Features)
+* [ChromaToggle Features](https://github.com/Aeroluna/Chroma/wiki/ChromaToggle-Features)
+* [FAQ](https://github.com/Aeroluna/Chroma/wiki/FAQ)
+* [Troubleshooting](https://github.com/Aeroluna/Chroma/wiki/Troubleshooting)
 
 # Download
 
 Currently, to download Chroma you need to join the [Chroma Discord](https://discord.gg/BBntx2e).
-There is a publicly available version for Beat Saber 0.12.2.
-To use the Chroma Suite on The latest version of Beat Saber, you currently need to be part of the [Alpha Testing Program](https://github.com/BinaryElement/Chroma/wiki/Closed-Beta).
+There is a publicly available version for Beat Saber 1.0.0.
+To use the Chroma Suite on The latest version of Beat Saber, you currently need to be part of the [Alpha Testing Program](https://github.com/Aeroluna/Chroma/wiki/Closed-Beta).
