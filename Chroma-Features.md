@@ -7,7 +7,7 @@ Chroma's big claim to fame - maps can be made with various fancy events, to incl
 This provides features such as fade ins, custom fade outs, soft strobing, gradients, and, obviously, more than two colours in one map.  Our goal is to make the virtual world colourful.  Beautiful.  Wonderful.  Magical.  Other words ending with "ful".  
 
 * Full Colour Control for Lightmapping
-* Other features such as ring spin intensity and laser movement controls coming SOON™
+* Other features such as ring spin intensity and laser movement controls
 * Brand new Unity based map maker - ChroMapper - coming SOON™TM™
 
 # Technicolour
@@ -35,21 +35,12 @@ Stop insulting lightmappers with your forceful takeover of their chosen colours 
       * Smooth Rainbow Sabers!
     * Barriers
       * Smooth Rainbow Barriers!
-    * Particles
-      * Requires ChromaSparks™ Extension Plugin
 
 # Custom Colours
 
-Why use a plugin called *Custom Colors* for custom colours??  They don't even have a U in their colour!  Blasphemy!  Even the way we spell colour has more content!
-
 Chroma provides a stronger level of control - or less control, should you desire it - than any other colour mod.  With an end goal of total customization, Chroma provides you with recolouring features that nobody even asked for!
+Want everything default with a green laser pointer?  Why not!
 
-**All these recolour options are totally independent.**  Your blocks and lights don't need to match, for example!  Want everything default with a green laser pointer?  Why not!
-
-* Recolour Blocks
-  * Block body
-  * Block arrow/dot (Coming SOON™)
-* Recolour Barriers
-* Recolour Lights
+* Recolour Neon Sign (Beat Saber text on main menu)
 * Recolour Platform Accouterments (border, feet sprite, etc)
 * Recolour Laser Pointer
