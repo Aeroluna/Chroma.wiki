@@ -28,13 +28,18 @@ Stop insulting lightmappers with your forceful takeover of their chosen colours 
     * Warm/Cold
     * Either Palette
     * True Random (no palette, just chaos!)
+    * Gradient (See below)
   * Many Different Elements To Randomize (or not randomize!)
     * Lights
     * Blocks
+    * Bombs
     * Sabers
       * Smooth Rainbow Sabers!
     * Barriers
       * Smooth Rainbow Barriers!
+* Gradient style
+  * All elements that are on the Gradient style will slowly have their color shift across the rainbow!
+  * (And they'll be synced up)
 
 # Custom Colours
 
