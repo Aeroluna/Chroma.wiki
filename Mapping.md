@@ -81,7 +81,7 @@ Example of _customEvents:
     * `"_endR"`: (float) Final red value
     * `"_endG"`: (float) Final green value
     * `"_endB"`: (float) Final blue value
-    * `"_endA"`: Final alpha value (OPTIONAL)
+    * `"_endA"`: (float) Final alpha value (OPTIONAL)
 * Obstacle Color
   * `"_customEvents"`
     * Will apply to all future walls
