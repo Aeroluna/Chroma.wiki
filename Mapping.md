@@ -131,7 +131,7 @@ Example of _customEvents:
     * Can only be applied to laser speed events
     * `"_lockPosition"`: (bool) Set to true and the event it is attached to will not reset laser positions (OPTIONAL)
     * `"_preciseSpeed"`: (float) Identical to just setting value, but allows for decimals (Will overwrite value) (OPTIONAL)
-    * `"_direction"`: (int) Set the spin direction (Can either be 0 or 1) (OPTIONAL)
+    * `"_direction"`: (int) Set the spin direction (0 left lasers spin CCW, 1 left lasers spin CW) (OPTIONAL)
 * Precise Rotation Event
   * `"_events"` -> `"_customData"`
     * Can only be applied to ring rotation events
