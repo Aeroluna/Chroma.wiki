@@ -46,17 +46,17 @@ Example of _customEvents:
     * `"_type"`: `"_lightRGB"`
     * `"_data"`:
       * `"_lightsID"`: Which type of lights to affect
-      * `"r"`: Red value
-      * `"g"`: Green value
-      * `"b"`: Blue value
-      * `"a"`: Alpha value (OPTIONAL)
+      * `"_r"`: Red value
+      * `"_g"`: Green value
+      * `"_b"`: Blue value
+      * `"_a"`: Alpha value (OPTIONAL)
   * `"_events"` -> `"_customData"`
     * `"_propID"`: Causes event to only affect specified [propagation group](https://streamable.com/byyda)
     * `"_lightID"`: Causes event to only affect specified [ID](https://streamable.com/dhs31)
-    * `"_lightR"`: Red value
-    * `"_lightG"`: Green value
-    * `"_lightB"`: Blue value
-    * `"_lightA"`: Alpha value (OPTIONAL)
+    * `"_r"`: Red value
+    * `"_g"`: Green value
+    * `"_b"`: Blue value
+    * `"_a"`: Alpha value (OPTIONAL)
 * Gradient
   * Hate placing a thousand color blocks for a gradient? So do I. This will handle all of that for you
   * `"_customEvents"`
@@ -89,28 +89,28 @@ Example of _customEvents:
     * Will apply to all future walls
     * `"_type"`: `"_obstacleColor"`
     * `"_data"`:
-      * `"r"`: Red value
-      * `"g"`: Green value
-      * `"b"`: Blue value
+      * `"_r"`: Red value
+      * `"_g"`: Green value
+      * `"_b"`: Blue value
   * `"_obstacles"` -> `"_customData"`
     * Will only apply to the single wall it's attached to
-    * `"_obstacleR"`: Red value
-    * `"_obstacleG"`: Green value
-    * `"_obstacleB"`: Blue value
+    * `"_r"`: Red value
+    * `"_g"`: Green value
+    * `"_b"`: Blue value
 * Bomb Color
   * `"_customEvents"`
     * Will apply to all bombs
     * `"_type"`: `"_bombColor"`
     * `"_data"`:
-      * `"r"`: Red value
-      * `"g"`: Green value
-      * `"b"`: Blue value
+      * `"_r"`: Red value
+      * `"_g"`: Green value
+      * `"_b"`: Blue value
   * `"_notes"` -> `"_customData"`
     * Can only be applied to notes of type 3
     * Will only apply to the single bomb it's attached to
-    * `"_bombR"`: Red value
-    * `"_bombG"`: Green value
-    * `"_bombB"`: Blue value
+    * `"_r"`: Red value
+    * `"_g"`: Green value
+    * `"_b"`: Blue value
 * Note Color
   * When a note with a custom color is cut, the saber will turn its color to that custom color
   * `"_customEvents"`
@@ -118,14 +118,14 @@ Example of _customEvents:
     * `"_type"`: `"_noteColor"`
     * `"_data"`:
       * `"_id"`: Note type to set. 0 = left/red, 1 = right/blue
-      * `"r"`: Red value
-      * `"g"`: Green value
-      * `"b"`: Blue value
+      * `"_r"`: Red value
+      * `"_g"`: Green value
+      * `"_b"`: Blue value
   * `"_notes"` -> `"_customData"`
     * Will only apply to the single note it's attached to
-    * `"_noteR"`: Red value
-    * `"_noteG"`: Green value
-    * `"_noteB"`: Blue value
+    * `"_r"`: Red value
+    * `"_g"`: Green value
+    * `"_b"`: Blue value
   
 ## Data Events
 * Precise Laser Event
