@@ -3,7 +3,7 @@
 Chroma is capable of enabling more lighting options, as well as doing other crazy lighting stuff.
 Note that specially-coloured lightmaps can be designed to work well with AND without Chroma installed.
 
-Note that currently **only the RGB event is enabled in MediocreMapper**.  The below info is *technobabble* - in other words, if you're interested in other features and/or JSON event data, this is for you.
+NOTE: All RGBA values are on a 0-1 scale (Not a 0-255 scale)
 
 All of these events are done through CustomJSONData, from either the "_customData" field or "_customEvents"
 
@@ -45,101 +45,102 @@ Example of _customEvents:
   * `"_customEvents"`
     * `"_type"`: `"_lightRGB"`
     * `"_data"`:
-      * `"_lightsID"`: Which type of lights to affect
-      * `"_r"`: Red value
-      * `"_g"`: Green value
-      * `"_b"`: Blue value
-      * `"_a"`: Alpha value (OPTIONAL)
+      * `"_lightsID"`: (int) Which type of lights to affect
+      * `"_r"`: (float) Red value
+      * `"_g"`: (float) Green value
+      * `"_b"`: (float) Blue value
+      * `"_a"`: (float) Alpha value (OPTIONAL)
   * `"_events"` -> `"_customData"`
-    * `"_propID"`: Causes event to only affect specified [propagation group](https://streamable.com/byyda)
-    * `"_lightID"`: Causes event to only affect specified [ID](https://streamable.com/dhs31)
-    * `"_r"`: Red value
-    * `"_g"`: Green value
-    * `"_b"`: Blue value
-    * `"_a"`: Alpha value (OPTIONAL)
+    * `"_propID"`: (int) Causes event to only affect specified [propagation group](https://streamable.com/byyda) (OPTIONAL)
+    * `"_lightID"`: (int) Causes event to only affect specified [ID](https://streamable.com/dhs31) (OPTIONAL)
+    * `"_r"`: (float) Red value
+    * `"_g"`: (float) Green value
+    * `"_b"`: (float) Blue value
+    * `"_a"`: (float) Alpha value (OPTIONAL)
 * Gradient
   * Hate placing a thousand color blocks for a gradient? So do I. This will handle all of that for you
   * `"_customEvents"`
     * `"_type"`: `"_lightGradient"`
     * `"_data"`:
-      * `"_lightsID"`: Which type of lights to affect
-      * `"_duration"`: How long should it take to get from start color to end color (in beats)
-      * `"_startR"`: Initial red value
-      * `"_startG"`: Initial green value
-      * `"_startB"`: Initial blue value
-      * `"_startA"`: Initial alpha value (OPTIONAL)
-      * `"_endR"`: Final red value
-      * `"_endG"`: Final green value
-      * `"_endB"`: Final blue value
-      * `"_endA"`: Final alpha value (OPTIONAL)
+      * `"_lightsID"`: (int) Which type of lights to affect
+      * `"_duration"`: (float) How long should it take to get from start color to end color (in beats)
+      * `"_startR"`: (float) Initial red value
+      * `"_startG"`: (float) Initial green value
+      * `"_startB"`: (float) Initial blue value
+      * `"_startA"`: (float) Initial alpha value (OPTIONAL)
+      * `"_endR"`: (float) Final red value
+      * `"_endG"`: (float) Final green value
+      * `"_endB"`: (float) Final blue value
+      * `"_endA"`: (float) Final alpha value (OPTIONAL)
   * `"_events"` -> `"_customData"`
     * A gradient can be declared inside a `_event`'s `_customData` in pretty much the identical way
-    * `"_lightsID"`: Which type of lights to affect
-    * `"_duration"`: How long should it take to get from start color to end color (in beats)
-      * `"_startR`": Initial red value
-      * `"_startG"`: Initial green value
-      * `"_startB"`: Initial blue value
-      * `"_startA"`: Initial alpha value (OPTIONAL)
-      * `"_endR"`: Final red value
-      * `"_endG"`: Final green value
-      * `"_endB"`: Final blue value
-      * `"_endA"`: Final alpha value (OPTIONAL)
+    * `"_lightsID"`: (int) Which type of lights to affect
+    * `"_duration"`: (float) How long should it take to get from start color to end color (in beats)
+    * `"_startR`": (float) Initial red value
+    * `"_startG"`: (float) Initial green value
+    * `"_startB"`: (float) Initial blue value
+    * `"_startA"`: (float) Initial alpha value (OPTIONAL)
+    * `"_endR"`: (float) Final red value
+    * `"_endG"`: (float) Final green value
+    * `"_endB"`: (float) Final blue value
+    * `"_endA"`: Final alpha value (OPTIONAL)
 * Obstacle Color
   * `"_customEvents"`
     * Will apply to all future walls
     * `"_type"`: `"_obstacleColor"`
     * `"_data"`:
-      * `"_r"`: Red value
-      * `"_g"`: Green value
-      * `"_b"`: Blue value
+      * `"_r"`: (float) Red value
+      * `"_g"`: (float) Green value
+      * `"_b"`: (float) Blue value
   * `"_obstacles"` -> `"_customData"`
     * Will only apply to the single wall it's attached to
-    * `"_r"`: Red value
-    * `"_g"`: Green value
-    * `"_b"`: Blue value
+    * `"_r"`: (float) Red value
+    * `"_g"`: (float) Green value
+    * `"_b"`: (float) Blue value
 * Bomb Color
   * `"_customEvents"`
     * Will apply to all bombs
     * `"_type"`: `"_bombColor"`
     * `"_data"`:
-      * `"_r"`: Red value
-      * `"_g"`: Green value
-      * `"_b"`: Blue value
+      * `"_r"`: (float) Red value
+      * `"_g"`: (float) Green value
+      * `"_b"`: (float) Blue value
   * `"_notes"` -> `"_customData"`
     * Can only be applied to notes of type 3
     * Will only apply to the single bomb it's attached to
-    * `"_r"`: Red value
-    * `"_g"`: Green value
-    * `"_b"`: Blue value
+    * `"_r"`: (float) Red value
+    * `"_g"`: (float) Green value
+    * `"_b"`: (float) Blue value
 * Note Color
   * When a note with a custom color is cut, the saber will turn its color to that custom color
   * `"_customEvents"`
     * Will apply to all notes
     * `"_type"`: `"_noteColor"`
     * `"_data"`:
-      * `"_id"`: Note type to set. 0 = left/red, 1 = right/blue
-      * `"_r"`: Red value
-      * `"_g"`: Green value
-      * `"_b"`: Blue value
+      * `"_id"`: (int) Note type to set. 0 = left/red, 1 = right/blue
+      * `"_r"`: (float) Red value
+      * `"_g"`: (float) Green value
+      * `"_b"`: (float) Blue value
   * `"_notes"` -> `"_customData"`
     * Will only apply to the single note it's attached to
-    * `"_r"`: Red value
-    * `"_g"`: Green value
-    * `"_b"`: Blue value
+    * `"_r"`: (float) Red value
+    * `"_g"`: (float) Green value
+    * `"_b"`: (float) Blue value
   
 ## Data Events
 * Precise Laser Event
   * `"_events"` -> `"_customData"`
     * Can only be applied to laser speed events
-    * `"_lockPosition"`: Set to true and the event it is attached to will not reset laser positions
-    * `"_preciseSpeed"`: Identical to just setting value, but allows for decimals (Will overwrite value)
-    * `"_direction"`: Set the spin direction (Can either be 0 or 1)
+    * `"_lockPosition"`: (bool) Set to true and the event it is attached to will not reset laser positions (OPTIONAL)
+    * `"_preciseSpeed"`: (float) Identical to just setting value, but allows for decimals (Will overwrite value) (OPTIONAL)
+    * `"_direction"`: (int) Set the spin direction (Can either be 0 or 1) (OPTIONAL)
 * Precise Rotation Event
   * `"_events"` -> `"_customData"`
     * Can only be applied to ring rotation events
-    * `"_nameFilter"`: Causes event to only affect rings with a listed name (e.g. SmallTrackLaneRings, BigTrackLaneRings)
-    * `"_reset"`: Will reset the rings when set to true (Overwrites values below)
-    * `"_stepMult"`: I'm honestly not sure what effect this has.
-    * `"_propMult"`: Dictates the rate at which rings behind the first one have physics applied to them.  High value makes all rings move simultaneously, low value gives them [significant delay](https://streamable.com/vsdr9)
-    * `"_speedMult"`: Dictates the [speed multiplier of the rings](https://streamable.com/fxlse)
-    * `"_counterSpin"`: Causes the smaller ring to [spin in the opposite direction](https://streamable.com/4duyy)
+    * `"_nameFilter"`: (string) Causes event to only affect rings with a listed name (e.g. SmallTrackLaneRings, BigTrackLaneRings) (OPTIONAL)
+    * `"_reset"`: (bool) Will reset the rings when set to true (Overwrites values below) (OPTIONAL)
+    * `"_stepMult"`: (float) I'm honestly not sure what effect this has. (OPTIONAL)
+    * `"_propMult"`: (float) Dictates the rate at which rings behind the first one have physics applied to them.  High value makes all rings move simultaneously, low value gives them [significant delay](https://streamable.com/vsdr9) (OPTIONAL)
+    * `"_speedMult"`: (float) Dictates the [speed multiplier of the rings](https://streamable.com/fxlse) (OPTIONAL)
+    * `"_direction"`: (int) Direction to spin the rings (1 spins clockwise, 0 spins counter-clockwise) (OPTIONAL)
+    * `"_counterSpin"`: (bool) Causes the smaller ring to [spin in the opposite direction](https://streamable.com/4duyy) (OPTIONAL)
