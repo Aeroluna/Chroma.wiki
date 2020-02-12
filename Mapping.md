@@ -1,5 +1,3 @@
-# Lightmap Events
-
 Chroma is capable of enabling more lighting options, as well as doing other crazy lighting stuff.
 Note that specially-coloured lightmaps can be designed to work well with AND without Chroma installed.
 
