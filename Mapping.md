@@ -137,7 +137,7 @@ Example of _customEvents:
     * Can only be applied to ring rotation events
     * `"_nameFilter"`: (string) Causes event to only affect rings with a listed name (e.g. SmallTrackLaneRings, BigTrackLaneRings) (OPTIONAL)
     * `"_reset"`: (bool) Will reset the rings when set to true (Overwrites values below) (OPTIONAL)
-    * `"_stepMult"`: (float) I'm honestly not sure what effect this has. (OPTIONAL)
+    * `"_stepMult"`: (float) Dictates how far the rings will spin. (OPTIONAL)
     * `"_propMult"`: (float) Dictates the rate at which rings behind the first one have physics applied to them.  High value makes all rings move simultaneously, low value gives them [significant delay](https://streamable.com/vsdr9) (OPTIONAL)
     * `"_speedMult"`: (float) Dictates the [speed multiplier of the rings](https://streamable.com/fxlse) (OPTIONAL)
     * `"_direction"`: (int) Direction to spin the rings (1 spins clockwise, 0 spins counter-clockwise) (OPTIONAL)
