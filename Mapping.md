@@ -43,7 +43,7 @@ Example of _customEvents:
   * `"_customEvents"`
     * `"_type"`: `"_lightRGB"`
     * `"_data"`:
-      * `"_lightsID"`: (int) Which type of lights to affect
+      * `"_event"`: (int) Which type of lights to affect
       * `"_r"`: (float) Red value
       * `"_g"`: (float) Green value
       * `"_b"`: (float) Blue value
@@ -60,7 +60,7 @@ Example of _customEvents:
   * `"_customEvents"`
     * `"_type"`: `"_lightGradient"`
     * `"_data"`:
-      * `"_lightsID"`: (int) Which type of lights to affect
+      * `"_event"`: (int) Which type of lights to affect
       * `"_duration"`: (float) How long should it take to get from start color to end color (in beats)
       * `"_startR"`: (float) Initial red value
       * `"_startG"`: (float) Initial green value
@@ -72,7 +72,7 @@ Example of _customEvents:
       * `"_endA"`: (float) Final alpha value (OPTIONAL)
   * `"_events"` -> `"_customData"`
     * A gradient can be declared inside a `_event`'s `_customData` in pretty much the identical way
-    * `"_lightsID"`: (int) Which type of lights to affect
+    * `"_event"`: (int) Which type of lights to affect
     * `"_duration"`: (float) How long should it take to get from start color to end color (in beats)
     * `"_startR`": (float) Initial red value
     * `"_startG"`: (float) Initial green value
