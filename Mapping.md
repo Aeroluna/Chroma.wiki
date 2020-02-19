@@ -90,11 +90,13 @@ Example of _customEvents:
       * `"_r"`: (float) Red value
       * `"_g"`: (float) Green value
       * `"_b"`: (float) Blue value
+      * `"_a"`: (float) Alpha value, but contrary to what you might think, this will not make walls invisible. This just affects the glow on the walls. If we're all being honest here, I just included this to do dumb stuff with like this: [["_a": 1]](https://cdn.discordapp.com/attachments/642393483000283146/679470944103825428/unknown.png), [["_a": 0]](https://cdn.discordapp.com/attachments/642393483000283146/679470028097192026/unknown.png) (Yes, that is about 22k rgb walls) (OPTIONAL)
   * `"_obstacles"` -> `"_customData"`
     * Will only apply to the single wall it's attached to
     * `"_r"`: (float) Red value
     * `"_g"`: (float) Green value
     * `"_b"`: (float) Blue value
+    * `"_a"`: (float) See above (OPTIONAL)
 * Bomb Color
   * `"_customEvents"`
     * Will apply to all bombs
