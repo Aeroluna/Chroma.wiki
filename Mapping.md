@@ -59,7 +59,7 @@ Example of _customEvents:
 * Gradient
   * Hate placing a thousand color blocks for a gradient? So do I. This will handle all of that for you
   * `"_customEvents"`
-    * `"_type"`: `"_lightGradient"`
+    * `"_type"`: `"AddGradient"`
     * `"_data"`:
       * `"_event"`: (int) Which type of lights to affect
       * `"_duration"`: (float) How long should it take to get from start color to end color (in beats)
@@ -74,7 +74,7 @@ Example of _customEvents:
 * Obstacle Color
   * `"_customEvents"`
     * Will apply to all future walls
-    * `"_type"`: `"_obstacleColor"`
+    * `"_type"`: `"SetObstacleColor"`
     * `"_data"`:
       * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Note on alpha: contrary to what you might think, this will not make walls invisible. This just affects the glow on the walls and you really shouldn't set it. If we're all being honest here, I just included this to do dumb stuff with like this: [["_a": 1]](https://cdn.discordapp.com/attachments/642393483000283146/679470944103825428/unknown.png), [["_a": 0]](https://cdn.discordapp.com/attachments/642393483000283146/679470028097192026/unknown.png) Yes, that is about 22k RGB walls)
   * `"_obstacles"` -> `"_customData"`
@@ -83,7 +83,7 @@ Example of _customEvents:
 * Bomb Color
   * `"_customEvents"`
     * Will apply to all bombs
-    * `"_type"`: `"_bombColor"`
+    * `"_type"`: `"SetBombColor"`
     * `"_data"`:
       * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
   * `"_notes"` -> `"_customData"`
@@ -94,7 +94,7 @@ Example of _customEvents:
   * When a note with a custom color is cut, the saber will turn its color to that custom color
   * `"_customEvents"`
     * Will apply to all notes
-    * `"_type"`: `"_noteColor"`
+    * `"_type"`: `"SetNoteColor"`
     * `"_data"`:
       * `"_id"`: (int) Note type to set. 0 = left/red, 1 = right/blue
       * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
