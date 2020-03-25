@@ -3,7 +3,7 @@ Note that specially-coloured lightmaps can be designed to work well with AND wit
 
 NOTE: All RGBA values are on a 0-1 scale (Not a 0-255 scale)
 
-All of these events are done through CustomJSONData, from either the "_customData" field or "_customEvents"
+All of these cool features are done through CustomJSONData, from either the "_customData" field or "_customEvents"
 
 Example of _customData:
 
@@ -37,24 +37,25 @@ Example of _customEvents:
     "_events":[
     // ...
 
-## Color Events
+## Info.dat Data
+* Environment Removal
+  * Hate the Green Day logo or the cars in RocketEnvironment? This allows you to disable any objects in the environment
+  * This goes within the per-level _customData, NOT the top level _customData
+  * `"_customData"`
+    * `"_environmentRemoval"`: `[List of objects you want to remove goes here, with commas between]` Recommended to use UnityIPADebugger to find the name of the objects. e.g. `RocketCar` for cars in RocketEnvironment, `Logo` for Green Day logo
+
+## Color Data
 * RGB
   * Will apply color to all future lights of the same type
   * `"_customEvents"`
-    * `"_type"`: `"_lightRGB"`
+    * `"_type"`: `"SetLightColor"`
     * `"_data"`:
       * `"_event"`: (int) Which type of lights to affect
-      * `"_r"`: (float) Red value
-      * `"_g"`: (float) Green value
-      * `"_b"`: (float) Blue value
-      * `"_a"`: (float) Alpha value (OPTIONAL)
+      * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
   * `"_events"` -> `"_customData"`
     * `"_propID"`: (int) Causes event to only affect specified [propagation group](https://streamable.com/byyda) (OPTIONAL)
     * `"_lightID"`: (int) Causes event to only affect specified [ID](https://streamable.com/dhs31) (OPTIONAL)
-    * `"_r"`: (float) Red value
-    * `"_g"`: (float) Green value
-    * `"_b"`: (float) Blue value
-    * `"_a"`: (float) Alpha value (OPTIONAL)
+    * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
 * Gradient
   * Hate placing a thousand color blocks for a gradient? So do I. This will handle all of that for you
   * `"_customEvents"`
@@ -62,55 +63,33 @@ Example of _customEvents:
     * `"_data"`:
       * `"_event"`: (int) Which type of lights to affect
       * `"_duration"`: (float) How long should it take to get from start color to end color (in beats)
-      * `"_startR"`: (float) Initial red value
-      * `"_startG"`: (float) Initial green value
-      * `"_startB"`: (float) Initial blue value
-      * `"_startA"`: (float) Initial alpha value (OPTIONAL)
-      * `"_endR"`: (float) Final red value
-      * `"_endG"`: (float) Final green value
-      * `"_endB"`: (float) Final blue value
-      * `"_endA"`: (float) Final alpha value (OPTIONAL)
+      * `"_startColor"`: `[r, g, b, a]` (float) Initial color at beginning of gradient
+      * `"_endColor"`: `[r, g, b, a]` (float) Final color of gradient
   * `"_events"` -> `"_customData"`
     * A gradient can be declared inside a `_event`'s `_customData` in pretty much the identical way
     * `"_event"`: (int) Which type of lights to affect
     * `"_duration"`: (float) How long should it take to get from start color to end color (in beats)
-    * `"_startR`": (float) Initial red value
-    * `"_startG"`: (float) Initial green value
-    * `"_startB"`: (float) Initial blue value
-    * `"_startA"`: (float) Initial alpha value (OPTIONAL)
-    * `"_endR"`: (float) Final red value
-    * `"_endG"`: (float) Final green value
-    * `"_endB"`: (float) Final blue value
-    * `"_endA"`: (float) Final alpha value (OPTIONAL)
+    * `"_startColor"`: `[r, g, b, a]` (float) Initial color at beginning of gradient
+    * `"_endColor"`: `[r, g, b, a]` (float) Final color of gradient
 * Obstacle Color
   * `"_customEvents"`
     * Will apply to all future walls
     * `"_type"`: `"_obstacleColor"`
     * `"_data"`:
-      * `"_r"`: (float) Red value
-      * `"_g"`: (float) Green value
-      * `"_b"`: (float) Blue value
-      * `"_a"`: (float) Alpha value, but contrary to what you might think, this will not make walls invisible. This just affects the glow on the walls. If we're all being honest here, I just included this to do dumb stuff with like this: [["_a": 1]](https://cdn.discordapp.com/attachments/642393483000283146/679470944103825428/unknown.png), [["_a": 0]](https://cdn.discordapp.com/attachments/642393483000283146/679470028097192026/unknown.png) (Yes, that is about 22k rgb walls) (OPTIONAL)
+      * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Note on alpha: contrary to what you might think, this will not make walls invisible. This just affects the glow on the walls and you really shouldn't set it. If we're all being honest here, I just included this to do dumb stuff with like this: [["_a": 1]](https://cdn.discordapp.com/attachments/642393483000283146/679470944103825428/unknown.png), [["_a": 0]](https://cdn.discordapp.com/attachments/642393483000283146/679470028097192026/unknown.png) Yes, that is about 22k RGB walls)
   * `"_obstacles"` -> `"_customData"`
     * Will only apply to the single wall it's attached to
-    * `"_r"`: (float) Red value
-    * `"_g"`: (float) Green value
-    * `"_b"`: (float) Blue value
-    * `"_a"`: (float) See above (OPTIONAL)
+    * `"_color"`: (float) See above
 * Bomb Color
   * `"_customEvents"`
     * Will apply to all bombs
     * `"_type"`: `"_bombColor"`
     * `"_data"`:
-      * `"_r"`: (float) Red value
-      * `"_g"`: (float) Green value
-      * `"_b"`: (float) Blue value
+      * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
   * `"_notes"` -> `"_customData"`
     * Can only be applied to notes of type 3
     * Will only apply to the single bomb it's attached to
-    * `"_r"`: (float) Red value
-    * `"_g"`: (float) Green value
-    * `"_b"`: (float) Blue value
+    * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
 * Note Color
   * When a note with a custom color is cut, the saber will turn its color to that custom color
   * `"_customEvents"`
@@ -118,14 +97,10 @@ Example of _customEvents:
     * `"_type"`: `"_noteColor"`
     * `"_data"`:
       * `"_id"`: (int) Note type to set. 0 = left/red, 1 = right/blue
-      * `"_r"`: (float) Red value
-      * `"_g"`: (float) Green value
-      * `"_b"`: (float) Blue value
+      * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
   * `"_notes"` -> `"_customData"`
     * Will only apply to the single note it's attached to
-    * `"_r"`: (float) Red value
-    * `"_g"`: (float) Green value
-    * `"_b"`: (float) Blue value
+    * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
   
 ## Data Events
 * Precise Laser Event
