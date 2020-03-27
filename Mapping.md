@@ -53,6 +53,7 @@ Example of _customEvents:
       * `"_event"`: (int) Which type of lights to affect
       * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
   * `"_events"` -> `"_customData"`
+    * Will only apply to the single light it's attached to
     * `"_propID"`: (int) Causes event to only affect specified [propagation group](https://streamable.com/byyda) (OPTIONAL)
     * `"_lightID"`: (int) Causes event to only affect specified [ID](https://streamable.com/dhs31) (OPTIONAL)
     * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
@@ -93,7 +94,6 @@ Example of _customEvents:
 * Note Color
   * When a note with a custom color is cut, the saber will turn its color to that custom color
   * `"_customEvents"`
-    * Will apply to all notes
     * `"_type"`: `"SetNoteColor"`
     * `"_data"`:
       * `"_id"`: (int) Note type to set. 0 = left/red, 1 = right/blue
@@ -101,6 +101,14 @@ Example of _customEvents:
   * `"_notes"` -> `"_customData"`
     * Will only apply to the single note it's attached to
     * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
+* Saber Color
+  * Instantly sets the color of the sabers. Will be overridden when hitting a note
+  * `"_customEvents"`
+    * Will apply to all notes
+    * `"_type"`: `"SetSaberColor"`
+    * `"_data"`:
+      * `"_id"`: (int) Saber type to set. 0 = left/red, 1 = right/blue
+      * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
   
 ## Data Events
 * Precise Laser Event
