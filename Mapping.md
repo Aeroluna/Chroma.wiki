@@ -59,19 +59,13 @@ Example of _customEvents:
     * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
 * Gradient
   * Hate placing a thousand color blocks for a gradient? So do I. This will handle all of that for you
-  * `"_customEvents"`
-    * `"_type"`: `"AddGradient"`
-    * `"_data"`:
+  * `"_events"` -> `"_customData"`
+    * `"_lightGradient"`:
+      * A gradient can be declared inside a `_event`'s `_customData` in pretty much the identical way
       * `"_event"`: (int) Which type of lights to affect
       * `"_duration"`: (float) How long should it take to get from start color to end color (in beats)
       * `"_startColor"`: `[r, g, b, a]` (float) Initial color at beginning of gradient
       * `"_endColor"`: `[r, g, b, a]` (float) Final color of gradient
-  * `"_events"` -> `"_customData"`
-    * A gradient can be declared inside a `_event`'s `_customData` in pretty much the identical way
-    * `"_event"`: (int) Which type of lights to affect
-    * `"_duration"`: (float) How long should it take to get from start color to end color (in beats)
-    * `"_startColor"`: `[r, g, b, a]` (float) Initial color at beginning of gradient
-    * `"_endColor"`: `[r, g, b, a]` (float) Final color of gradient
 * Obstacle Color
   * `"_customEvents"`
     * Will apply to all future walls
@@ -101,14 +95,6 @@ Example of _customEvents:
   * `"_notes"` -> `"_customData"`
     * Will only apply to the single note it's attached to
     * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
-* Saber Color
-  * Instantly sets the color of the sabers. Will be overridden when hitting a note
-  * `"_customEvents"`
-    * Will apply to all notes
-    * `"_type"`: `"SetSaberColor"`
-    * `"_data"`:
-      * `"_id"`: (int) Saber type to set. 0 = left/red, 1 = right/blue
-      * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified)
   
 ## Data Events
 * Precise Laser Event
