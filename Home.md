@@ -3,9 +3,7 @@
 Here at Chroma® we value your eye-cone-thingies.  
 A recent trend of duochromitis has plagued the VR community this last year, and we've decided to balance the playing field.  
 
-Chroma®, and it's big brother ChromaToggle™, can bring you up from your sad, rainbowless life into a world of Pentachrome™ magic.  Experience the joy of having up to six different colours of blocks flying towards you at break neck speed!  If that's not enough for you, we even offer a cacophony of Technicolour© lightwaves, to bring your eyes to their knees!
-
-ChromaToggle® can take any map you already know and love and turn it into something much more intense, with its **On-The-Fly** (OTF) map tweak system!  Take any two hand map and play it with one hand!  Take any one hand map and play it with four hands!  The possibilities are endless!
+Chroma®, can bring you up from your sad, rainbowless life into a world of Pentachrome™ magic.  Experience the joy of having up to six different colours of blocks flying towards you at break neck speed!  If that's not enough for you, we even offer a cacophony of Technicolour© lightwaves, to bring your eyes to their knees!
 
 The Chroma Suite™ also boasts the most power in colour customization you've ever seen, allowing you to customize blocks, lights, sabers, and barriers into not just one but multiple colours!  Standard gameplay works as you would expect, but we also offer you Pentachrome lighting to bring your duochrome world to the next (three) levels!  And if that's not enough for you, **Technicolour** is a fully customizeable, palette based version of Rainbow mode, that can be applied to blocks, lights, sabers, barriers, in any combination!
 
