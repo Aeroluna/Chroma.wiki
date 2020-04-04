@@ -7,6 +7,7 @@ Chroma's big claim to fame - maps can be made with various fancy events, to incl
 This provides features such as fade ins, custom fade outs, soft strobing, gradients, and, obviously, more than two colours in one map.  Our goal is to make the virtual world colourful.  Beautiful.  Wonderful.  Magical.  Other words ending with "ful".  
 
 * Full Colour Control for Lightmapping
+* Full Colour Control of obstacles, notes, and even bombs for some reason!
 * Other features such as ring spin intensity and laser movement controls
 * Brand new Unity based map maker - ChroMapper - coming SOON™TM™
 
