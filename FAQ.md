@@ -17,4 +17,4 @@ When selecting your song (ie in the song list), look at the panel on your left -
 
 ## It Doesn't Work! / X Doesn't Work!
 
-See the [troubleshooting page](https://github.com/BinaryElement/Chroma/wiki/Troubleshooting) for, well, troubleshooting.
+See the [troubleshooting page](https://github.com/Aeroluna/Chroma/wiki/Troubleshooting) for, well, troubleshooting.
