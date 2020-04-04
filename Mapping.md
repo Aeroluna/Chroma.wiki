@@ -66,6 +66,7 @@ Example of _customEvents:
       * `"_duration"`: (float) How long should it take to get from start color to end color (in beats)
       * `"_startColor"`: `[r, g, b, a]` (float) Initial color at beginning of gradient
       * `"_endColor"`: `[r, g, b, a]` (float) Final color of gradient
+      * `"_easing"`: (string) Gradient will ease according to this field. Use [these names](https://easings.net/en) as the string
 * Obstacle Color
   * `"_customEvents"`
     * Will apply to all future walls
