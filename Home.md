@@ -3,9 +3,9 @@
 Here at Chroma® we value your eye-cone-thingies.  
 A recent trend of duochromitis has plagued the VR community this last year, and we've decided to balance the playing field.  
 
-Chroma®, can bring you up from your sad, rainbowless life into a world of Pentachrome™ magic.  Experience the joy of having up to six different colours of blocks flying towards you at break neck speed!  If that's not enough for you, we even offer a cacophony of Technicolour© lightwaves, to bring your eyes to their knees!
+Chroma®, can bring you up from your sad, rainbowless life into a world of colorful magic. We offer a cacophony of Technicolour© lightwaves, to bring your eyes to their knees!
 
-The Chroma Suite™ also boasts the most power in colour customization you've ever seen, allowing you to customize blocks, lights, sabers, and barriers into not just one but multiple colours!  Standard gameplay works as you would expect, but we also offer you Pentachrome lighting to bring your duochrome world to the next (three) levels!  And if that's not enough for you, **Technicolour** is a fully customizeable, palette based version of Rainbow mode, that can be applied to blocks, lights, sabers, barriers, in any combination!
+The Chroma Suite™ also boasts the most power in colour customization you've ever seen, allowing you to customize blocks, lights, sabers, and barriers into not just one but multiple colours! And if that's not enough for you, **Technicolour** is a fully customizeable, palette based version of Rainbow lights, that can be applied to blocks, lights, sabers, barriers, in any combination!
 
 ## Important Pages/Links
 * [**Chroma Discord**](https://discord.gg/BBntx2e)
@@ -15,6 +15,4 @@ The Chroma Suite™ also boasts the most power in colour customization you've ev
 
 # Download
 
-Currently, to download Chroma you need to join the [Chroma Discord](https://discord.gg/BBntx2e).
-There is a publicly available version for Beat Saber 1.0.0.
-To use the Chroma Suite on The latest version of Beat Saber, you currently need to be part of the [Alpha Testing Program](https://github.com/Aeroluna/Chroma/wiki/Closed-Beta).
+It's on Mod Assistant, get it while it's hot!
