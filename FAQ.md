@@ -6,22 +6,9 @@ Which is why this wiki exists now!  Start at the [Home Page](https://github.com/
 ## Dependencies
 
 **Chroma Dependencies**
-* BSIPA v3.13.7 or higher
-* BS Utils v1.3.3 or higher
-* BeatSaberMarkupLanguage v1.1.0 or higher
-* CustomJSONData v0.0.4 or higher
-* CustomEvents v0.0.4 or higher
-
-## How Do I Play Insert-Gamemode-Here
-
-gamemodes no worky right now
-
-## When Will Chroma Release Publicly?  Or At Least Come Out Of CBT?
-
-There's a few barriers to public release.
-
-First, because of the size of the mod, when it's ready to be reviewed for public release, this takes a long time (because nobody wants to do it...). 
-Second, at the same time 0.13.2 came out and destroyed all the mods, *especially this one*, Kiwi had personal problems and went MIA.
+* BS Utils v1.4.7 or higher
+* BeatSaberMarkupLanguage v1.2.2 or higher
+* CustomJSONData v0.1.2 or higher
 
 ## How Do I Use Technicolour
 
