@@ -1,5 +1,5 @@
 Chroma is capable of enabling more lighting options, as well as doing other crazy lighting stuff.
-Note that specially-coloured lightmaps can be designed to work well with AND without Chroma installed.
+#### If you use any of these features, you MUST add "Chroma" as a suggestion or requirement for your map for them to function, you can go [Here](https://github.com/Kylemc1413/SongCore/blob/master/README.md) to see how adding suggestions/requirements to the info.dat works
 
 NOTE: All RGBA values are on a 0-1 scale (Not a 0-255 scale)
 
